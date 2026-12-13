@@ -1,6 +1,6 @@
 {
     "name": "microweber-templates/nomad",
-    "description": "Nomad \u2014 a thin child of the Base template.",
+    "description": "Nomad — a thin child of the Base template.",
     "type": "microweber-template",
     "authors": [
         {
@@ -16,11 +16,6 @@
         "child",
         "base"
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\Nomad\\": ""
-        }
-    },
     "extra": {
         "preview_url": "https://templates.microweber.com/nomad/public"
     },
