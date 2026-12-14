@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/nomad/public"
+        "preview_url": "https://templates.microweber.com/nomad/public",
+        "target-dir": "Nomad"
     },
-    "target-dir": "Nomad"
+    "license": "MIT"
 }
