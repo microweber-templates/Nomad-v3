@@ -27,10 +27,10 @@ img, video { max-width: 100%; display: block; }
 }
 
 .bar {
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 20;
-    background: #fff;
+    background: rgb(255, 255, 255);
+    height: 65px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
@@ -39,24 +39,36 @@ img, video { max-width: 100%; display: block; }
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-    min-height: 78px;
+    height: 65px;
+    min-height: 65px;
 }
 
 .wordmark {
-    color: var(--yellow);
+    color: rgb(255, 199, 31);
     font-size: 30px;
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1;
     letter-spacing: 0;
 }
 
 .nav-toggle {
     display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 25px;
+    height: 25px;
+    margin-left: auto;
+    padding: 0;
     border: 0;
     background: transparent;
-    font: inherit;
-    font-weight: 600;
     cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    height: 2px;
+    background: rgb(0, 0, 0);
 }
 
 .nav {
@@ -66,15 +78,26 @@ img, video { max-width: 100%; display: block; }
 }
 
 .nav a {
-    color: #000;
-    font-weight: 500;
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+}
+
+.nav a[href="#top"]::after {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-left: 8px;
+    border-radius: 50%;
+    background: rgb(255, 199, 31);
+    vertical-align: middle;
 }
 
 .nav a:hover { color: var(--yellow); }
 
 .hero {
     position: relative;
-    min-height: calc(100vh - 78px);
+    min-height: calc(100vh - 65px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -108,9 +131,22 @@ img, video { max-width: 100%; display: block; }
 
 .hero h1 {
     margin: 0 0 12px;
-    font-size: clamp(48px, 7vw, 84px);
-    font-weight: 600;
-    line-height: 1.05;
+    color: rgb(255, 255, 255);
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.create { padding: 48px 0 12px; }
+
+.create h3 {
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: left;
 }
 
 .hero p {
@@ -133,12 +169,31 @@ img, video { max-width: 100%; display: block; }
     background: var(--panel);
 }
 
+.portrait { position: relative; }
+
 .idealists img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     min-height: 420px;
 }
+
+.who {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    bottom: 28px;
+    margin: 0;
+    color: rgb(255, 255, 255);
+}
+
+.who b {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.who span { display: block; }
 
 .idealists .panel {
     display: flex;
@@ -150,9 +205,10 @@ img, video { max-width: 100%; display: block; }
 
 .idealists h2 {
     margin: 0 0 16px;
-    font-size: clamp(28px, 3vw, 36px);
-    font-weight: 600;
-    line-height: 1.25;
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.5;
 }
 
 .idealists .years {
@@ -306,14 +362,25 @@ button.send {
     padding: 36px 0;
 }
 
-.site-footer p { margin: 0 0 6px; }
+.site-footer p,
+.site-footer small {
+    display: block;
+    margin: 0 0 8px;
+    color: rgb(255, 255, 255);
+}
+
+.site-footer small { font-size: 14px; }
 
 @media (max-width: 860px) {
+    .bar,
+    .bar .wrap { height: 73px; min-height: 73px; }
+    .hero { min-height: calc(100vh - 73px); }
+    .hero h1 { font-size: 32px; }
     .nav-toggle { display: inline-flex; }
     .nav {
         display: none;
         position: absolute;
-        top: 78px;
+        top: 73px;
         left: 0;
         right: 0;
         flex-direction: column;
