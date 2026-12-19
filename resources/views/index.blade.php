@@ -6,7 +6,8 @@
     <title>Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}?v=4">
+    <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}?v=6">
 </head>
 <body class="Nomad">
     <main id="top">
@@ -37,8 +38,15 @@
         </header>
 
         <section class="create">
-            <div class="wrap">
-                <h3>Let us create...</h3>
+            <div class="wrap create-grid">
+                <div>
+                    <h3>Let us create...</h3>
+                    <p>You may contribute a small amount via PayPal if Nomad Force Template is useful for you. This will absolutely help us to keep creating better CSS templates for you.</p>
+                    <p>We provide you 100% free templates on TemplateMo website. Images are provided by FreePik and Unsplash websites.</p>
+                </div>
+                <div>
+                    <p class="bootstrap-copy">This Bootstrap 5 layout is free to use for your business. You are allowed to edit it in any way you like. However, please do not redistribute this template ZIP file for a template download purpose on any other website such as Free CSS collections.</p>
+                </div>
             </div>
         </section>
 
@@ -160,10 +168,14 @@
                         <input id="email" name="email" type="email" placeholder="Email address" aria-label="Email address" required>
                     </div>
                     <textarea id="help" name="help" placeholder="Tell us about the project" aria-label="Tell us about the project"></textarea>
+                    <button type="submit">Send</button>
                 </form>
+                <div class="contact-meta">
+                    <a href="mailto:info@company.com">info@company.com</a>
+                    <p>6100 Your address here<br>Palo Alto, CA</p>
+                </div>
             </div>
             <div class="map-band">
-                <a class="maps-open" href="https://www.google.com/maps/search/?api=1&amp;query=One+Infinite+Loop%2C+Cupertino%2C+CA+95014" target="_blank" rel="noopener">Open in Maps</a>
                 <iframe title="One Infinite Loop, Cupertino" src="https://maps.google.com/maps?f=q&amp;hl=en&amp;q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;ie=UTF8&amp;om=1&amp;z=14&amp;output=embed"></iframe>
             </div>
         </section>
@@ -176,6 +188,7 @@
             <small>© All Rights Reserved.</small>
         </div>
     </footer>
+    <button id="to-top" type="button" aria-label="Back to top"><i class="mdi mdi-arrow-up"></i></button>
     <script>
         document.querySelector('.nav-toggle').addEventListener('click', function () {
             var nav = document.getElementById('site-nav');
@@ -195,6 +208,15 @@
         document.querySelector('#contact form').addEventListener('submit', function (event) {
             event.preventDefault();
         });
+        var toTop = document.getElementById('to-top');
+        function paintTop() {
+            toTop.classList.toggle('is-on', window.scrollY > 40);
+        }
+        window.addEventListener('scroll', paintTop, { passive: true });
+        toTop.addEventListener('click', function () {
+            window.scrollTo(0, 0);
+        });
+        paintTop();
     </script>
 </body>
 </html>
