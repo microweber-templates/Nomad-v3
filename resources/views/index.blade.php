@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
-    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}?v=6">
+    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}?v=7">
 </head>
 <body class="Nomad">
     <main id="top">

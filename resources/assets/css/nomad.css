@@ -108,6 +108,10 @@ img, video { max-width: 100%; display: block; }
     vertical-align: middle;
 }
 
+.nav a:not(:first-child)::after {
+    opacity: 0;
+}
+
 .nav a:hover { color: var(--yellow); }
 
 .hero {
@@ -520,6 +524,7 @@ textarea {
     padding: 0;
     background: rgb(244, 162, 97);
     color: rgb(255, 255, 255);
+    opacity: 0.4;
     cursor: pointer;
 }
 
@@ -607,4 +612,6 @@ textarea {
     .feature .shot img,
     .portfolio img,
     .shot img { height: 240px; }
+    #to-top,
+    #to-top.is-on { display: none; }
 }
