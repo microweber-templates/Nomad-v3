@@ -6,7 +6,7 @@
     <title>Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/nomad.css') }}?v=4">
 </head>
 <body class="Nomad">
     <main id="top">
@@ -43,16 +43,35 @@
         </section>
 
         <section class="idealists" id="studio">
-            <div class="portrait">
-                <img src="{{ template_asset('img/content/lena-rabkina-evvzwsnhnf4-unsplashjpg.jpg') }}" alt="Studio portrait">
-                <p class="who"><b>Beverly A Richardson</b><span>Creator</span></p>
-            </div>
-            <div class="panel">
-                <h2>We&#8217;re - idealists and strategic thinkers.</h2>
-                <p class="years">Over six years in the video business</p>
-                <div class="links">
-                    <a href="#news">Read News &amp; Events</a>
-                    <a href="#contact">Work with Us</a>
+            <div class="band">
+                <img class="side" src="{{ template_asset('img/content/lena-rabkina-evvzwsnhnf4-unsplashjpg.jpg') }}" alt="Studio portrait">
+                <div class="panel">
+                    <h2>We&#8217;re - idealists and strategic thinkers.</h2>
+                    <p class="years">Over six years in the video business</p>
+                    <div class="links">
+                        <a href="#news">Read News &amp; Events</a>
+                        <a href="#contact">Work with Us</a>
+                    </div>
+                </div>
+                <div class="slider">
+                    <div class="slide is-on">
+                        <img src="{{ template_asset('img/content/appy-african-american-professional-manager-smiling-lookjpg.jpg') }}" alt="Beverly A Richardson">
+                        <p class="who"><b>Beverly A Richardson</b><span>Creator</span></p>
+                    </div>
+                    <div class="slide">
+                        <img src="{{ template_asset('img/content/tudio-shot-beautiful-happy-retired-caucasian-female-withjpg.jpg') }}" alt="Margaret J Otero">
+                        <p class="who"><b>Margaret J Otero</b><span>Game Designer</span></p>
+                    </div>
+                    <div class="slide">
+                        <img src="{{ template_asset('img/content/sia-business-woman-feeling-happy-smiling-looking-camera-jpg.jpg') }}" alt="Maryln E Walker">
+                        <p class="who"><b>Maryln E Walker</b><span>Social Media Ninja</span></p>
+                    </div>
+                    <div class="slide">
+                        <img src="{{ template_asset('img/content/orking-business-ladyjpg.jpg') }}" alt="Maryln E Walker">
+                        <p class="who"><b>Maryln E Walker</b><span>Social Media Ninja</span></p>
+                    </div>
+                    <button class="arrow prev" type="button" aria-label="Previous"></button>
+                    <button class="arrow next" type="button" aria-label="Next"></button>
                 </div>
             </div>
         </section>
@@ -135,29 +154,17 @@
         <section class="section" id="contact">
             <div class="wrap">
                 <h2>Dont' be shy, write to us</h2>
-                <div class="contact-grid">
-                    <form action="#contact">
-                        <label for="name">Name</label>
-                        <input id="name" name="name" type="text" required>
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" required>
-                        <label for="help">How can we help?</label>
-                        <textarea id="help" name="help"></textarea>
-                        <label for="services">Services</label>
-                        <select id="services" name="services">
-                            <option>Branding</option>
-                            <option>Digital Experiences</option>
-                            <option>Web Development</option>
-                        </select>
-                        <button class="send" type="submit">Send</button>
-                        <p class="sent" id="sent">Your Email was sent successfully</p>
-                    </form>
-                    <div class="address">
-                        <p>info@company.com</p>
-                        <p>6100 Your address here</p>
-                        <p>Palo Alto, CA</p>
+                <form class="contact-form" action="#contact">
+                    <div class="contact-row">
+                        <input id="name" name="name" type="text" placeholder="Full name" aria-label="Full name" required>
+                        <input id="email" name="email" type="email" placeholder="Email address" aria-label="Email address" required>
                     </div>
-                </div>
+                    <textarea id="help" name="help" placeholder="Tell us about the project" aria-label="Tell us about the project"></textarea>
+                </form>
+            </div>
+            <div class="map-band">
+                <a class="maps-open" href="https://www.google.com/maps/search/?api=1&amp;query=One+Infinite+Loop%2C+Cupertino%2C+CA+95014" target="_blank" rel="noopener">Open in Maps</a>
+                <iframe title="One Infinite Loop, Cupertino" src="https://maps.google.com/maps?f=q&amp;hl=en&amp;q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;ie=UTF8&amp;om=1&amp;z=14&amp;output=embed"></iframe>
             </div>
         </section>
     </main>
@@ -175,9 +182,18 @@
             var open = nav.classList.toggle('open');
             this.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
+        var slides = document.querySelectorAll('.slider .slide');
+        var slideIndex = 0;
+        function showSlide(next) {
+            slideIndex = (next + slides.length) % slides.length;
+            slides.forEach(function (slide, index) {
+                slide.classList.toggle('is-on', index === slideIndex);
+            });
+        }
+        document.querySelector('.arrow.prev').addEventListener('click', function () { showSlide(slideIndex - 1); });
+        document.querySelector('.arrow.next').addEventListener('click', function () { showSlide(slideIndex + 1); });
         document.querySelector('#contact form').addEventListener('submit', function (event) {
             event.preventDefault();
-            document.getElementById('sent').style.display = 'block';
         });
     </script>
 </body>
