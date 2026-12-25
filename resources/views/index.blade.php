@@ -41,11 +41,11 @@
             <div class="wrap create-grid">
                 <div>
                     <h3>Let us create...</h3>
-                    <p>You may contribute a small amount via PayPal if Nomad Force Template is useful for you. This will absolutely help us to keep creating better CSS templates for you.</p>
-                    <p>We provide you 100% free templates on TemplateMo website. Images are provided by FreePik and Unsplash websites.</p>
+                    <p>We are a small video studio that turns ideas into stories worth watching. From the first sketch to the final cut, we handle every frame with care.</p>
+                    <p>Brand films, product launches, social clips and documentaries, crafted to move the people who matter to you.</p>
                 </div>
                 <div>
-                    <p class="bootstrap-copy">This Bootstrap 5 layout is free to use for your business. You are allowed to edit it in any way you like. However, please do not redistribute this template ZIP file for a template download purpose on any other website such as Free CSS collections.</p>
+                    <p class="bootstrap-copy">Tell us what you want to say and who you want to reach. We will shape a video that fits your brand, your budget and your deadline, and keep you involved at every stage.</p>
                 </div>
             </div>
         </section>
@@ -64,19 +64,19 @@
                 <div class="slider">
                     <div class="slide is-on">
                         <img src="{{ template_asset('img/content/appy-african-american-professional-manager-smiling-lookjpg.jpg') }}" alt="Beverly A Richardson">
-                        <p class="who"><b>Beverly A Richardson</b><span>Creator</span></p>
+                        <p class="who"><b>Beverly A Richardson</b><span>Director</span></p>
                     </div>
                     <div class="slide">
                         <img src="{{ template_asset('img/content/tudio-shot-beautiful-happy-retired-caucasian-female-withjpg.jpg') }}" alt="Margaret J Otero">
-                        <p class="who"><b>Margaret J Otero</b><span>Game Designer</span></p>
+                        <p class="who"><b>Margaret J Otero</b><span>Editor</span></p>
                     </div>
                     <div class="slide">
                         <img src="{{ template_asset('img/content/sia-business-woman-feeling-happy-smiling-looking-camera-jpg.jpg') }}" alt="Maryln E Walker">
-                        <p class="who"><b>Maryln E Walker</b><span>Social Media Ninja</span></p>
+                        <p class="who"><b>Maryln E Walker</b><span>Cinematographer</span></p>
                     </div>
                     <div class="slide">
-                        <img src="{{ template_asset('img/content/orking-business-ladyjpg.jpg') }}" alt="Maryln E Walker">
-                        <p class="who"><b>Maryln E Walker</b><span>Social Media Ninja</span></p>
+                        <img src="{{ template_asset('img/content/orking-business-ladyjpg.jpg') }}" alt="Darla K Simmons">
+                        <p class="who"><b>Darla K Simmons</b><span>Producer</span></p>
                     </div>
                     <button class="arrow prev" type="button" aria-label="Previous"></button>
                     <button class="arrow next" type="button" aria-label="Next"></button>
@@ -96,7 +96,7 @@
                             </div>
                             <small class="meta">04/03/2024 01:49 pm</small>
                             <h3>What happened to new viral video?</h3>
-                            <p>What happened to new viral video? Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt…</p>
+                            <p>We break down the ingredients behind this month's most-shared clip and what brands can learn from it.</p>
                         </a>
                     </article>
                     <div class="stack">
@@ -110,7 +110,7 @@
                             <div>
                                 <h3>Job Opportunities: Digital, Marketing</h3>
                                 <small class="meta">04/03/2024 01:49 pm</small>
-                                <p>What happened to new viral video? Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt…</p>
+                                <p>We are hiring. Explore open roles across our digital and marketing teams and come build with us.</p>
                             </div>
                         </article>
                         <article class="card row-card">
@@ -123,7 +123,7 @@
                             <div>
                                 <h3>The rise of the gig economy spells the end for these workers the old system</h3>
                                 <small class="meta">04/03/2024 01:36 pm</small>
-                                <p>What happened to new viral video? Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt…</p>
+                                <p>How freelance creators are reshaping the way video work gets made, and what it means for studios.</p>
                             </div>
                         </article>
                     </div>
@@ -161,7 +161,7 @@
 
         <section class="section" id="contact">
             <div class="wrap">
-                <h2>Dont' be shy, write to us</h2>
+                <h2>Don't be shy, write to us</h2>
                 <form class="contact-form" action="#contact">
                     <div class="contact-row">
                         <input id="name" name="name" type="text" placeholder="Full name" aria-label="Full name" required>
@@ -184,7 +184,7 @@
     <footer class="site-footer">
         <div class="wrap">
             <p>Burgas, Bulgaria</p>
-            <p>This is example text. Click here to edit it.</p>
+            <p>A video studio telling stories worth watching.</p>
             <small>© All Rights Reserved.</small>
         </div>
     </footer>
